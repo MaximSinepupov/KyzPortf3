@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h3>Расписание уроков:</h3>
+
+    <ol type="1" id="pred">
+        <li>Программирование</li>
+        <li>Математика</li>
+        <li>Информатика</li>
+        <li>МПО</li>
+    </ol>
+
+    <script>
+    var oPred=document.getElementById('pred');
+
+    newItem5 = document.createElement('LI');
+newText5 = document.createTextNode ('ПО ЭВМ'); 
+newItem5.appendChild(newText5);
+oPred.appendChild(newItem5) 
+
+        
+newItem = document.createElement('LI');
+newText = document.createTextNode ('Веб-дизайн');
+newItem.appendChild(newText);
+oPred.appendChild(newItem); 
+curItem=oPred.children[2]; 
+oPred.insertBefore(newItem,curItem) 
+
+oPred.removeChild(oPred.children[4]);
+
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Прямоугольный треугольнк</title>
+</head>
+<body>
+    <h1> Практическая работа №1 </h1>
+    <h2> Выполнил студент 3 "Г" Кузьмин Егор Олегович </h2>
+    <h2> вычислить гипотенузу и площади прямоугольного треугольнка </h2>
+    Катет 1=<i id="Kat1"></i><br>
+    Катет 2=<i id="Kat2"></i></br>
+    Гипотенуза =<b id="gip"></b>
+    Площадь =<b id="pl"></b>
+    <script>
+        var a; //катет 1
+        var b; //катет 2
+        var c; //гипотенуза
+        var s; //площадь
+        a=prompt ("Введите длину первого катета", "");
+        b=prompt ("Введите длину второго катета", "");
+        c=Math.sqrt (Math.pow (a,2)+(Math.pow (b,2)));
+        s=(a*b)/2
+        document.getElementById ("Kat1").innerHTML=a
+        document.getElementById ("Kat2").innerHTML=b
+        document.getElementById ("gip").innerHTML=c
+        document.getElementById ("pl").innerHTML=s
+        </script>
+</body>
+</html>

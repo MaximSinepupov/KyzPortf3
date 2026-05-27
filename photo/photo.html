@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Фотогалерея</title>
+    <style>
+        h1{
+            color:rgb(204, 175, 45);
+            text-align: center;
+        }
+    </style>
+</head>
+<body background="../background/фон.jpg">
+    <h1>Фотогалерея</h1>>
+    <center><button onclick="imgback()"><---</button><button onclick="imgnext()">---></button>
+        <br>
+    <img id="image" src="фото1.jpg" width="350"></center>
+    <script language="javascript">
+        var i=0;
+        var image=document.getElementById("image");
+        // Добавте свои картинки через запятую
+        var imgs=new Array('фото1.jpg', 'фото2.jpg','3.jpg');
+        function imgnext() {
+            i++;
+            image.src=imgs[i];
+        }
+        function imgback() {
+            i--;
+            image.src=imgs[i];
+        }
+    </script>
+    <center>
+        <a href="../index.html"><img src="../background/кнопка.webp" width="350" height="150"></a>
+    </center>
+</body>
+</html>

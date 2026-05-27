@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Итоговый тест</title>
+    <style type="text/css">
+        b{
+            color:rgb(204, 175, 45);
+        }
+        h2{
+            color:rgb(204, 175, 45);
+        }
+        i{
+            color:rgb(204, 175, 45);
+        }
+        a.invisible{
+            text-decoration: none;
+            color:rgb(204, 175, 45);
+        }
+    </style>
+</head>
+<body background="background/фон.jpg">
+    <script>
+        function Ok(){
+            var Elem="Фамилия: "+ document.f.Family.value + "\nИмя: "+ document.f.Name.value;
+            var A = new Array(document.f.t11, document.f.t12, document.f.t13, document.f.t21, document.f.t22, document.f.t23, document.f.t31, document.f.t32, document.f.t33, document.f.t41, document.f.t42, document.f.t43,
+            document.f.t51, document.f.t52, document.f.t53, document.f.t61, document.f.t62, document.f.t63, document.f.t71, document.f.t72, document.f.t73, document.f.t81, document.f.t82, document.f.t83, 
+            document.f.t91, document.f.t92, document.f.t93, document.f.t101, document.f.t102); //Это хранение ответов (массив)
+            var Res = 0;
+            for (i in A){
+                if(A[i].checked)Res=Res + parseInt(A[i].value);
+            }
+            switch (Res){
+                case 0: alert(Elem + "\nВаша отметка - неудовлетворительно");
+                break;
+                case 1: alert(Elem + "\nВаша отметка - неудовлетворительно");
+                break;
+                case 2: alert(Elem + "\nВаша отметка - неудовлетворительно");
+                break;
+                case 3: alert(Elem + "\nВаша отметка - неудовлетворительно");
+                break;
+                case 4: alert(Elem + "\nВаша отметка - неудовлетворительно");
+                break;
+                case 5: alert(Elem + "\nВаша отметка - удовлетворительно");
+                break;
+                case 6: alert(Elem + "\nВаша отметка - удовлетворительно");
+                break;
+                case 7: alert(Elem + "\nВаша отметка - хорошо");
+                break;
+                case 8: alert(Elem + "\nВаша отметка - хорошо");
+                break;
+                case 9: alert(Elem + "\nВаша отметка - отлично");
+                break;
+                case 10: alert(Elem + "\nВаша отметка - отлично");
+                break;
+            }
+        }
+    </script>
+    <form name="f">
+        <h2>Введите свои данные: </h2>
+        <table>
+            <tr><td><b>Фамилия:</b></td><td><input type ='text' name="Family" size="20" onblur="this.value=this.value.charAt(0).toUpperCase()+this.value.slice(1)"></td></tr>
+            <tr><td><b>Имя:</b></td><td><input type ='text' name="Name" size="20" onblur="this.value=this.value.charAt(0).toUpperCase()+this.value.slice(1)"></td></tr>
+        </table>
+        <p align="center">
+        <font size="5"><b>Итоговый тест</b></font></p>
+        <font size="4"><b>1. Гипертекст это:</b></font><br>
+        <font size="3">
+            <input type="radio" name="a1" id="t11" value="1"><b>Это текст, содержащий гиперссылки</b><br>
+            <input type="radio" name="a1" id="t12" value="0"><b>Это программа для просмотра веб-страниц на экране монитора</b><br>
+            <input type="radio" name="a1" id="t13" value="0"><b>Это гипертекстовый документ в Интернете</b><br>
+                <br><br>
+        </font>
+        <font size="4"><b>2. В чем отличие между локальной и глобальной переменной?</b></font><br>
+        <font size="3">
+            <input type="radio" name="a2" id="t21" value="0"><b>Отличий нет</b><br>
+            <input type="radio" name="a2" id="t22" value="0"><b>Локальные видны повсюду, глобальные только в функциях</b><br>
+            <input type="radio" name="a2" id="t23" value="1"><b>Глобальные видны повсюду, локальные только в функциях</b><br>
+                <br><br>
+        <font size="4"><b>3. Какой оператор вернет тип переменной, переданной ему в качестве аргумента?</b></font><br>
+        <font size="3">
+            <input type="radio" name="a3" id="t31" value="0"><b>native</b><br>
+            <input type="radio" name="a3" id="t32" value="0"><b>instanceof</b><br>
+            <input type="radio" name="a3" id="t33" value="1"><b>typeof</b><br>
+                <br><br>
+        <font size="4"><b>4. Можно ли в скрипте перевести посетителя на другую страницу сайта?</b></font><br>
+        <font size="3">
+            <input type="radio" name="a4" id="t41" value="1"><b>Да, куда угодно</b><br>
+            <input type="radio" name="a4" id="t42" value="0"><b>Да, но только в рамках текущего сайта</b><br>
+            <input type="radio" name="a4" id="t43" value="0"><b>Нет, нельзя</b><br>
+                <br><br>
+        <font size="4"><b>5. Чем в JavaScript является функция? </b></font><br>
+        <font size="3">
+            <input type="radio" name="a5" id="t51" value="1"><b>Объектом</b><br>
+            <input type="radio" name="a5" id="t52" value="0"><b>Последовательностью</b><br>
+            <input type="radio" name="a5" id="t53" value="0"><b>Строкой</b><br>
+                <br><br>
+        <font size="4"><b>6. Сколько значений в JavaScript может принимать логический тип? </b></font><br>
+        <font size="3">
+            <input type="radio" name="a6" id="t61" value="0"><b>Одно</b><br>
+            <input type="radio" name="a6" id="t62" value="1"><b>Два</b><br>
+            <input type="radio" name="a6" id="t63" value="0"><b>Три</b><br>
+                <br><br>
+        <font size="4"><b>7. Какие конструкции для циклов есть в javascript?</b></font><br>
+        <font size="3">
+            <input type="radio" name="a7" id="t71" value="0"><b>Только одна: for</b><br>
+            <input type="radio" name="a7" id="t72" value="1"><b>Три: for, while и do…while.</b><br>
+            <input type="radio" name="a7" id="t73" value="0"><b>Только две: for и while.</b><br>
+                <br><br>
+        <font size="4"><b>8. Что определяет переменная?</b></font><br>
+        <font size="3">
+            <input type="radio" name="a8" id="t81" value="1"><b>Символическое имя для значения</b><br>
+            <input type="radio" name="a8" id="t82" value="0"><b>Тип данных</b><br>
+            <input type="radio" name="a8" id="t83" value="0"><b>Тип значения </b><br>
+                <br><br>
+        <font size="4"><b>9. Как объявить функцию в JavaScript?</b></font><br>
+        <font size="3">
+            <input type="radio" name="a9" id="t91" value="0"><b>function = MyFunction()</b><br>
+            <input type="radio" name="a9" id="t92" value="0"><b>function:MyFunction()</b><br>
+            <input type="radio" name="a9" id="t93" value="1"><b>function = New MyFunction()</b><br>
+                <br><br>
+        <font size="4"><b>10. Существует ли в JavaScript символьный тип данных? </b></font><br>
+        <font size="3">
+            <input type="radio" name="a10" id="t101" value="1"><b>Да</b><br>
+            <input type="radio" name="a10" id="t102" value="0"><b>Нет</b><br>
+                <br><br>
+                <br><br><br><br><br>
+                <h2>Критерии оценивания:</h2>
+                <h2>От 0 до 4 баллов - неудовлетворительно;</h2>
+                <h2>От 5 до 6 баллов - удовлетворительно;</h2>
+                <h2>От 7 до 8 баллов - хорошо;</h2>
+                <h2>От 9 до 10 баллов - отлично;</h2>
+        <p align="center">
+            <input onclick="Ok();" type="button" value="Завершить">
+            <input type="reset" name="reset" value="Сброс">
+        </p>
+    </form>
+    <center>
+        <a href="index.html"><img src="background/кнопка.webp" width="350" height="150"></a>
+    </center>
+</body>
+</html>

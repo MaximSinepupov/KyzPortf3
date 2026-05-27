@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+function Car (name, model, color){
+this.name=name;
+this.model=model;
+this.color=color;
+}
+var myCar= new Car();
+//Car.prototype.owner='Иванов';
+myCar.name = "Lada";
+myCar.model = "2107";
+myCar.color = "Blue";
+document.write(myCar.name,'.', myCar.model,'.', myCar.color);
+
+
+    </script>
+</body>
+</html>
